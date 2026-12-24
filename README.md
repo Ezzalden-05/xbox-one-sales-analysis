@@ -10,3 +10,5 @@ Xbox One sales are heavily concentrated in a small set of blockbuster titles, le
 
 ## How to Run
 python analysis.py
+
+- Dataset encoding: `latin1` (`Data/XboxOne_GameSales.csv`, 613 rows, 10 columns).
