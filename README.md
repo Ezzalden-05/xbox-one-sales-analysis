@@ -9,6 +9,7 @@ Xbox One sales are heavily concentrated in a small set of blockbuster titles, le
 `Year` and `Publisher` each contain 108 missing values, and regional figures represent units sold in millions rather than revenue.
 
 ## How to Run
+pip install pandas numpy
 python analysis.py
 
 - Dataset encoding: `latin1` (`Data/XboxOne_GameSales.csv`, 613 rows, 10 columns).
