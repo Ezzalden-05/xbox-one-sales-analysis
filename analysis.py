@@ -59,3 +59,4 @@ print("Blockbuster count:", len(high_sales_arr))
 # Normalize using broadcasting: (x - mean) / std
 df["Global_Z"] = (global_arr - mean_val) / std_np
 print("\nNormalized sample:\n", df[["Game", "Global", "Sales_Tier", "Global_Z"]].head(5))
+# Verified NumPy mean, std, argmax, mask, and broadcasting normalization.
