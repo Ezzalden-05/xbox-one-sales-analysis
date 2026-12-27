@@ -6,9 +6,10 @@
 Xbox One sales are heavily concentrated in a small set of blockbuster titles, led by Grand Theft Auto V. North America consistently accounts for the largest share of Global sales compared to Europe and Japan. Grouping by genre shows clear differences in both release counts and average Global sales across categories. NumPy normalization highlights strong positive skew, where only a few titles sit far above the mean.
 
 ## Limitation
-`Year` and `Publisher` each contain 108 missing values, and regional figures represent units sold in millions rather than revenue.
+Missing values in `Year` and `Publisher` alongside aggregate unit sales (without revenue or platform-patch context) limit direct profit and cross-release comparisons.
 
 ## How to Run
+```bash
 pip install pandas numpy
 python analysis.py
 
