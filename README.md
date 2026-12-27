@@ -13,3 +13,6 @@ pip install pandas numpy
 python analysis.py
 
 - Dataset encoding: `latin1` (`Data/XboxOne_GameSales.csv`, 613 rows, 10 columns).
+
+## Results
+The `results/summary.csv` file aggregates global sales (`Global`) by genre using count, mean, and maximum values. The `Global_Z_np` column adds a NumPy-computed z-score for `Global` sales to show how many standard deviations each title sits from the mean
