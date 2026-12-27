@@ -60,3 +60,6 @@ print("Blockbuster count:", len(high_sales_arr))
 df["Global_Z"] = (global_arr - mean_val) / std_np
 print("\nNormalized sample:\n", df[["Game", "Global", "Sales_Tier", "Global_Z"]].head(5))
 # Verified NumPy mean, std, argmax, mask, and broadcasting normalization.
+import os
+os.makedirs('results', exist_ok=True)
+df.groupby('Genre')['Global'].agg(['count', 'mean', 'max']).to_csv('results/summary.csv')
