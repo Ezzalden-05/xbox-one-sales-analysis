@@ -64,6 +64,6 @@ import os
 os.makedirs('results', exist_ok=True)
 df.groupby('Genre')['Global'].agg(['count', 'mean', 'max']).to_csv('results/summary.csv')
 
-x = df["Global-word"].to_numpy()
+x = df["Global"].to_numpy()
 df["Global_Z_np"] = (x - x.mean()) / x.std()
 print(df["Global_Z_np"].head(5))
