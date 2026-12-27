@@ -19,3 +19,5 @@ The `results/summary.csv` file aggregates global sales (`Global`) by genre using
 
 ## Notes
 Draft notes on genre distributions and outlier titles are being reviewed before finalizing the report.
+
+Edited on GitHub 
